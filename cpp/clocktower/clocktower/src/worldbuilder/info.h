@@ -1,6 +1,9 @@
 #pragma once
 #include <cstdint>
+#include <stdexcept>
+#include <format>
 #include <role.h>
+
 enum Player : uint16_t
 {
 	one = 0x0001,
@@ -24,33 +27,34 @@ enum Player : uint16_t
 enum class InfoType : uint8_t
 {
 	none,
-	
+
 	player_is_role_role_ping,
 	player_is_alignment_alignment_ping,
 
-	player_executed_ping,
-	player_night_death_ping,
-	player_day_death_ping,
-	no_night_death,
-	
-	washerwoman_role_ping,
-	librarian_role_ping,
-	investigator_role_ping,
-	chef_number,
-	empath_number_ping,
-	fortune_teller_check_ping,
-	undertaker_ping,
-	ravenkeeper_ping,
-	virgin_trigger,
-	virgin_execute,
-	slayer_shot,
+	//player_executed_ping,
+	//player_night_death_ping,
+	//player_day_death_ping,
+	//no_night_death,
+
+	//washerwoman_role_ping,
+	//librarian_role_ping,
+	//investigator_role_ping,
+	//chef_number,
+	//empath_number_ping,
+	//fortune_teller_check_ping,
+	//undertaker_ping,
+	//ravenkeeper_ping,
+	//virgin_trigger,
+	//virgin_execute,
+	//slayer_shot,
 };
 
 typedef struct Info
 {
-	uint16_t source;
-	uint16_t day;
 	float odds_sober;
+	uint16_t source;
+	InfoType info_type;
+	uint8_t day;
 } Info;
 
 typedef struct RolePingInfo : Info
@@ -85,3 +89,5 @@ typedef struct CheckPingInfo : Info
 	bool is_yes;
 	uint8_t padding;
 } CheckPingInfo;
+
+uint8_t count_possible_outcomes(const InfoType info_type, const Role seen_role);

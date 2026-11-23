@@ -24,6 +24,9 @@
     <ClCompile Include="test_role.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="test_info.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="pch.h">
