@@ -1,4 +1,4 @@
-from globals.data.game_info import GameInfo
+from python.globals.data.game_info import GameInfo
 from storyteller.base_storyteller import Storyteller
 
 

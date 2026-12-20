@@ -4,10 +4,10 @@ from itertools import combinations
 from math import exp, log
 from statistics import median
 
-from globals.data.game_info import GameInfo
-from worldbuilder.info import Info
-from worldbuilder.world_scoring.world import World
-from worldbuilder.world_scoring.world_validators import INFO_VALIDATORS
+from python.globals.data.game_info import GameInfo
+from python.worldbuilder.info import Info
+from python.worldbuilder.world_scoring.world import World
+from python.worldbuilder.world_scoring.world_validators import INFO_VALIDATORS
 
 
 def search_world_scores(game_info: GameInfo, learned_info: list[Info]):

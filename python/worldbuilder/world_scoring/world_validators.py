@@ -1,8 +1,8 @@
-from globals.data.game_info import GameInfo
-from helper import get_outsider_modifiers, is_demon, is_minion, is_outsider, is_townsfolk
-from worldbuilder.info import Info
-from worldbuilder.info_type import InfoType
-from worldbuilder.world_scoring.world import World
+from python.globals.data.game_info import GameInfo
+from python.helper import is_demon, is_minion, is_outsider, is_townsfolk
+from python.worldbuilder.info import Info
+from python.worldbuilder.info_type import InfoType
+from python.worldbuilder.world_scoring.world import World
 
 
 def _check_nothing(info: Info, world: World, game_info: GameInfo):

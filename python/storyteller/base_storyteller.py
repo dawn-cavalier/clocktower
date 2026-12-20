@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 
-from globals.data.game_info import GameInfo
+from python.globals.data.game_info import GameInfo
 
 
 class Storyteller(ABC):

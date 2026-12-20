@@ -1,9 +1,9 @@
 from itertools import combinations
 
-from helper import is_demon, is_minion, is_outsider, is_townsfolk
-from worldbuilder.info import Info
-from worldbuilder.info_type import InfoType
-from globals.enums.role_enum import Role
+from python.helper import is_demon, is_minion, is_outsider, is_townsfolk
+from python.worldbuilder.info import Info
+from python.worldbuilder.info_type import InfoType
+from python.globals.enums.role_enum import Role
 
 
 TROUBLE_BREWING = {

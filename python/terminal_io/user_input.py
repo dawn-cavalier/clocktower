@@ -1,8 +1,8 @@
 from typing import Any
 import builtins
 
-from globals.data.game_info import GameInfo
-from globals.enums.role_enum import Role
+from python.globals.data.game_info import GameInfo
+from python.globals.enums.role_enum import Role
 from storyteller.base_storyteller import Storyteller
 from storyteller.random_storyteller import RandomStoryteller
 

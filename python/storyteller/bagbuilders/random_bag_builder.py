@@ -1,8 +1,8 @@
 import random as r
 
-from globals.data.game_info import GameInfo
-from helper import get_bag_outsider_modification, is_outsider
-from globals.enums.role_enum import Role
+from python.globals.data.game_info import GameInfo
+from python.helper import get_bag_outsider_modification, is_outsider
+from python.globals.enums.role_enum import Role
 
 
 def build_random_bag(game_info: GameInfo):
